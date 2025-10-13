@@ -136,6 +136,5 @@ For production deployment:
 4. Configure environment variables
 5. Set up monitoring and logging
 
-## 📞 Support
 
-For issues or questions, check the logs in the `logs/` directory or review the FAQ database in `src/data/faq_database.py`.
+
