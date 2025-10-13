@@ -128,13 +128,8 @@ python -m pytest tests/
 
 ## 🚀 Deployment
 
-For production deployment:
 
-1. Set up a production WSGI server (Gunicorn)
-2. Configure reverse proxy (Nginx)
-3. Set up SSL certificates
-4. Configure environment variables
-5. Set up monitoring and logging
+
 
 
 
