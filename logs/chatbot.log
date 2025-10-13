@@ -1,0 +1,845 @@
+2025-10-09 13:20:02,697 - src.models.llama_model - INFO - Loading model: microsoft/DialoGPT-medium
+2025-10-09 13:20:06,216 - src.models.llama_model - INFO - Model loaded successfully
+2025-10-09 13:20:06,301 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.12.18.248:5000
+2025-10-09 13:20:06,301 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-10-09 13:20:06,498 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-09 13:20:15,911 - src.models.llama_model - INFO - Loading model: microsoft/DialoGPT-medium
+2025-10-09 13:20:19,350 - src.models.llama_model - INFO - Model loaded successfully
+2025-10-09 13:20:19,368 - werkzeug - WARNING -  * Debugger is active!
+2025-10-09 13:20:19,390 - werkzeug - INFO -  * Debugger PIN: 107-674-716
+2025-10-09 13:20:24,078 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:20:24] "GET / HTTP/1.1" 200 -
+2025-10-09 13:20:24,396 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:20:24] "GET /static/js/script.js HTTP/1.1" 200 -
+2025-10-09 13:20:24,400 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:20:24] "GET /static/css/style.css HTTP/1.1" 200 -
+2025-10-09 13:20:26,751 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:20:26] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__51aa827e_3e57_4b52_b4d3_64c741829356__0 HTTP/1.1[0m" 404 -
+2025-10-09 13:20:26,775 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:20:26] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__975c3924_4df1_4781_adc7_36b865bfbc0d__1 HTTP/1.1[0m" 404 -
+2025-10-09 13:20:26,808 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:20:26] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__c826b9f3_4e3e_494b_a3a0_de00e53c5f8b__2 HTTP/1.1[0m" 404 -
+2025-10-09 13:20:27,136 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:20:27] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__4ae38103_e5af_4762_8341_8b5fec7e1434__3 HTTP/1.1[0m" 404 -
+2025-10-09 13:20:27,147 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:20:27] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__3cd02363_e54e_4054_baad_ffb7e644ac82__4 HTTP/1.1[0m" 404 -
+2025-10-09 13:20:27,149 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:20:27] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__cf698445_7713_46fa_ad0d_a0ee144a4e62__5 HTTP/1.1[0m" 404 -
+2025-10-09 13:20:29,088 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:20:29] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__06801365_acc6_4367_9839_4a8e5edbe365__0 HTTP/1.1[0m" 404 -
+2025-10-09 13:20:29,108 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:20:29] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__05963bf1_12e0_4f30_910a_ba8503c29d4e__1 HTTP/1.1[0m" 404 -
+2025-10-09 13:20:29,142 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:20:29] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__e8caa865_5727_4f07_b77a_2f52fcf36972__2 HTTP/1.1[0m" 404 -
+2025-10-09 13:20:29,269 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:20:29] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__f754c697_387c_45b8_9ab5_13e2c360502c__0 HTTP/1.1[0m" 404 -
+2025-10-09 13:20:29,317 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:20:29] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__44a6eddf_b1a0_424e_975b_462cc7cf78a7__1 HTTP/1.1[0m" 404 -
+2025-10-09 13:20:29,384 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:20:29] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__690ab5dc_ebc0_4d61_a065_db63757f2bc5__2 HTTP/1.1[0m" 404 -
+2025-10-09 13:20:29,512 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:20:29] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__32559c10_ab93_41b2_ad43_9f6b4bbb3e38__0 HTTP/1.1[0m" 404 -
+2025-10-09 13:20:29,547 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:20:29] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__bd5fa903_ea51_41a2_b449_fb18a02ca98f__1 HTTP/1.1[0m" 404 -
+2025-10-09 13:20:29,579 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:20:29] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__a17a9b53_48df_404c_89c0_7c5a49ea53b8__2 HTTP/1.1[0m" 404 -
+2025-10-09 13:20:29,720 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:20:29] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__546ec755_8d1b_480a_8726_241e63ff88d4__0 HTTP/1.1[0m" 404 -
+2025-10-09 13:20:29,746 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:20:29] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__a30fe44b_1a4b_41b6_9a7b_5a4e5fbce813__1 HTTP/1.1[0m" 404 -
+2025-10-09 13:20:29,771 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:20:29] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__10e7096d_f77c_4776_b593_fb5e3004d236__2 HTTP/1.1[0m" 404 -
+2025-10-09 13:20:29,891 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:20:29] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__bfa0bec8_100c_4357_83f4_b65262403b7d__0 HTTP/1.1[0m" 404 -
+2025-10-09 13:20:29,913 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:20:29] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__a307821b_b94f_4946_9eb5_bb7f46a2e214__1 HTTP/1.1[0m" 404 -
+2025-10-09 13:20:29,933 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:20:29] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__579756f0_d320_4e20_8130_c568ee6fe701__2 HTTP/1.1[0m" 404 -
+2025-10-09 13:20:30,054 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:20:30] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__bdde72a3_5327_4052_8dcc_276e50b300f9__0 HTTP/1.1[0m" 404 -
+2025-10-09 13:20:30,076 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:20:30] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__08b9dd3f_ee75_4d6a_8cce_986f131f5a5e__1 HTTP/1.1[0m" 404 -
+2025-10-09 13:20:30,098 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:20:30] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__bca47473_fa81_4a76_b968_2da7158d4847__2 HTTP/1.1[0m" 404 -
+2025-10-09 13:22:07,804 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:22:07] "POST /api/chat HTTP/1.1" 200 -
+2025-10-09 13:28:25,191 - werkzeug - INFO -  * Detected change in 'C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\\Lib\\email\\policy.py', reloading
+2025-10-09 13:28:25,204 - werkzeug - INFO -  * Detected change in 'C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\\Lib\\email\\headerregistry.py', reloading
+2025-10-09 13:28:25,205 - werkzeug - INFO -  * Detected change in 'C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\\Lib\\email\\_header_value_parser.py', reloading
+2025-10-09 13:28:25,211 - werkzeug - INFO -  * Detected change in 'C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\\Lib\\email\\contentmanager.py', reloading
+2025-10-09 13:28:28,818 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-09 13:28:44,946 - src.models.llama_model - INFO - Loading model: microsoft/DialoGPT-medium
+2025-10-09 13:28:49,195 - src.models.llama_model - INFO - Model loaded successfully
+2025-10-09 13:28:49,278 - werkzeug - WARNING -  * Debugger is active!
+2025-10-09 13:28:49,309 - werkzeug - INFO -  * Debugger PIN: 107-674-716
+2025-10-09 13:29:43,575 - werkzeug - INFO -  * Detected change in 'C:\\Users\\reddy\\Downloads\\project implementation\\src\\models\\llama_model.py', reloading
+2025-10-09 13:29:43,576 - werkzeug - INFO -  * Detected change in 'C:\\Users\\reddy\\Downloads\\project implementation\\src\\models\\llama_model.py', reloading
+2025-10-09 13:29:43,576 - werkzeug - INFO -  * Detected change in 'C:\\Users\\reddy\\Downloads\\project implementation\\src\\models\\llama_model.py', reloading
+2025-10-09 13:29:45,766 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-09 13:29:54,583 - src.models.llama_model - INFO - Loading model: microsoft/DialoGPT-medium
+2025-10-09 13:29:57,350 - src.models.llama_model - INFO - Model loaded successfully
+2025-10-09 13:29:57,359 - werkzeug - WARNING -  * Debugger is active!
+2025-10-09 13:29:57,375 - werkzeug - INFO -  * Debugger PIN: 107-674-716
+2025-10-09 13:33:20,007 - werkzeug - INFO -  * Detected change in 'C:\\Users\\reddy\\Downloads\\project implementation\\src\\config\\settings.py', reloading
+2025-10-09 13:33:20,008 - werkzeug - INFO -  * Detected change in 'C:\\Users\\reddy\\Downloads\\project implementation\\src\\config\\settings.py', reloading
+2025-10-09 13:33:21,480 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-09 13:33:27,150 - src.models.llama_model - INFO - Loading model: microsoft/DialoGPT-medium
+2025-10-09 13:33:29,851 - src.models.llama_model - INFO - Model loaded successfully
+2025-10-09 13:33:29,862 - werkzeug - WARNING -  * Debugger is active!
+2025-10-09 13:33:29,876 - werkzeug - INFO -  * Debugger PIN: 107-674-716
+2025-10-09 13:33:35,411 - werkzeug - INFO -  * Detected change in 'C:\\Users\\reddy\\Downloads\\project implementation\\src\\data\\faq_database.py', reloading
+2025-10-09 13:33:35,412 - werkzeug - INFO -  * Detected change in 'C:\\Users\\reddy\\Downloads\\project implementation\\src\\data\\faq_database.py', reloading
+2025-10-09 13:33:35,412 - werkzeug - INFO -  * Detected change in 'C:\\Users\\reddy\\Downloads\\project implementation\\src\\data\\faq_database.py', reloading
+2025-10-09 13:33:35,412 - werkzeug - INFO -  * Detected change in 'C:\\Users\\reddy\\Downloads\\project implementation\\src\\data\\faq_database.py', reloading
+2025-10-09 13:33:37,017 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-09 13:47:48,295 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-10-09 13:47:48,296 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-10-09 13:47:52,478 - src.models.llama_model - INFO - Loading model: meta-llama/Llama-3.2-3B-Instruct
+2025-10-09 13:47:52,928 - src.models.llama_model - ERROR - Error loading model: You are trying to access a gated repo.
+Make sure to have access to it at https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct.
+401 Client Error. (Request ID: Root=1-68e76faf-0468b73f70302c130ae21801;2e62faab-4e78-4f5c-84a7-3e3e0172469c)
+
+Cannot access gated repo for url https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct/resolve/main/config.json.
+Access to model meta-llama/Llama-3.2-3B-Instruct is restricted. You must have access to it and be authenticated to access it. Please log in.
+2025-10-09 13:47:52,947 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.12.18.248:5000
+2025-10-09 13:47:52,948 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-10-09 13:47:52,958 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-09 13:48:00,109 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-10-09 13:48:00,110 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-10-09 13:48:05,281 - src.models.llama_model - INFO - Loading model: meta-llama/Llama-3.2-3B-Instruct
+2025-10-09 13:48:05,725 - src.models.llama_model - ERROR - Error loading model: You are trying to access a gated repo.
+Make sure to have access to it at https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct.
+401 Client Error. (Request ID: Root=1-68e76fbc-338ec9bb2b5eff9441e8e137;50462006-ddff-42f7-a191-6b0f833fdd73)
+
+Cannot access gated repo for url https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct/resolve/main/config.json.
+Access to model meta-llama/Llama-3.2-3B-Instruct is restricted. You must have access to it and be authenticated to access it. Please log in.
+2025-10-09 13:48:05,739 - werkzeug - WARNING -  * Debugger is active!
+2025-10-09 13:48:05,759 - werkzeug - INFO -  * Debugger PIN: 107-674-716
+2025-10-09 13:48:06,239 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:48:06] "GET / HTTP/1.1" 200 -
+2025-10-09 13:48:06,562 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:48:06] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-10-09 13:48:06,577 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:48:06] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-10-09 13:48:07,651 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:48:07] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__ea2966f7_7352_4af3_a711_ca6ade0eac74__0 HTTP/1.1[0m" 404 -
+2025-10-09 13:48:07,671 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:48:07] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__6c3bd63c_6409_45bf_97c8_88fd9e08ef3f__1 HTTP/1.1[0m" 404 -
+2025-10-09 13:48:07,696 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:48:07] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__13b6e573_e8f8_4ad2_b288_94643185cbae__2 HTTP/1.1[0m" 404 -
+2025-10-09 13:48:07,876 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:48:07] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__f0387727_1a95_41cb_afae_65c7355b05ba__3 HTTP/1.1[0m" 404 -
+2025-10-09 13:48:07,904 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:48:07] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__600916d8_fce5_4caa_8549_1fc895efdbb6__4 HTTP/1.1[0m" 404 -
+2025-10-09 13:48:07,926 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:48:07] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__edb26c0b_2281_439d_a1d4_f83775fdca60__5 HTTP/1.1[0m" 404 -
+2025-10-09 13:48:09,719 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:48:09] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__4597e800_b4ba_4a74_a4fd_2fd1eb6a4d2c__0 HTTP/1.1[0m" 404 -
+2025-10-09 13:48:09,738 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:48:09] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__caf7babd_855b_4049_9264_1a921916ef86__1 HTTP/1.1[0m" 404 -
+2025-10-09 13:48:09,768 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:48:09] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__b76f95a5_6ebc_4b23_820c_6b8fb4b84607__2 HTTP/1.1[0m" 404 -
+2025-10-09 13:48:09,886 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:48:09] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__ce033056_8a19_4cf4_a9b0_0b413a574e5d__0 HTTP/1.1[0m" 404 -
+2025-10-09 13:48:09,909 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:48:09] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__1995cc7b_8f01_4e26_80e7_16689e60e3ef__1 HTTP/1.1[0m" 404 -
+2025-10-09 13:48:09,941 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:48:09] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__90a27408_a606_41da_8c6f_c225011e9e68__2 HTTP/1.1[0m" 404 -
+2025-10-09 13:48:10,054 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:48:10] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__87b2abef_1649_4db0_937f_d883bd852365__0 HTTP/1.1[0m" 404 -
+2025-10-09 13:48:10,079 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:48:10] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__909807a7_be4a_4127_964b_afdfcc9ff1e2__1 HTTP/1.1[0m" 404 -
+2025-10-09 13:48:10,123 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:48:10] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__4d466e90_53d0_445b_9d37_54ab32d6f7e5__2 HTTP/1.1[0m" 404 -
+2025-10-09 13:48:10,268 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:48:10] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__326229b9_1b02_44c2_a34b_1c724711912a__0 HTTP/1.1[0m" 404 -
+2025-10-09 13:48:10,293 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:48:10] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__96f12e02_60e0_4416_a259_b32f9d14c584__1 HTTP/1.1[0m" 404 -
+2025-10-09 13:48:10,313 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:48:10] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__57da199b_145d_414b_968d_24cc6e836ff9__2 HTTP/1.1[0m" 404 -
+2025-10-09 13:48:10,423 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:48:10] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__3a0c62cf_f3c5_44f8_b0ac_50114426bc2a__0 HTTP/1.1[0m" 404 -
+2025-10-09 13:48:10,452 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:48:10] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__acc1707c_e0de_4070_be80_fc0c2de911c1__1 HTTP/1.1[0m" 404 -
+2025-10-09 13:48:10,472 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:48:10] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__d1dde858_7de8_4304_bea5_0a4689e03366__2 HTTP/1.1[0m" 404 -
+2025-10-09 13:48:10,590 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:48:10] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__31582cbe_fd9c_4467_9274_197676113ffd__0 HTTP/1.1[0m" 404 -
+2025-10-09 13:48:10,610 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:48:10] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__3dfd59e4_e949_40bc_887e_c67bef155e11__1 HTTP/1.1[0m" 404 -
+2025-10-09 13:48:10,632 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:48:10] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__29630536_7b8a_43d0_825b_78b53bcb4e2d__2 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:01,083 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:01] "POST /api/chat HTTP/1.1" 200 -
+2025-10-09 13:49:33,530 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:33] "GET / HTTP/1.1" 200 -
+2025-10-09 13:49:33,590 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:33] "GET /static/css/style.css HTTP/1.1" 200 -
+2025-10-09 13:49:33,603 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:33] "GET /static/js/script.js HTTP/1.1" 200 -
+2025-10-09 13:49:34,501 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:34] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__5542ba08_ee95_4e07_b2ea_70535284e354__0 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:34,518 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:34] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__de8f9cde_1a2b_4e8b_981f_1087965f15c9__1 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:34,522 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:34] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__9767cdf8_4994_4684_a690_0c9e2cf4d08a__2 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:34,996 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:34] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__4271dfcf_14e9_4a82_97a5_0e420bec998b__3 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:35,000 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:35] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__3bb8d760_d7d9_4305_b3a4_be9668ea2967__4 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:35,011 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:35] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__12e636bb_3fe1_472e_aa0b_ee20ac5bd1c0__5 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:35,652 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:35] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__d48e77fb_7fe6_45d0_a980_c7192cb6996c__0 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:35,671 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:35] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__ca3cd58b_d8b0_4fa3_b983_e1d0f7222508__1 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:35,676 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:35] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__6199f432_5324_4a8f_a963_a36d491feb2f__2 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:35,883 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:35] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__4de0333a_c7cf_4be5_87a2_88415a97157e__0 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:35,885 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:35] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__675e8a0d_046a_4539_8a0d_6e3312e6a3d1__1 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:35,887 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:35] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__129c9604_ac62_4bda_ba4b_4cf5bf41819e__2 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:35,904 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:35] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__235970d9_0961_4664_8a61_1cd05c7a6a99__0 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:35,918 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:35] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__40f9a3d3_60c2_4670_a62e_5e0f70c7d053__1 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:35,920 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:35] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__fcc200f7_7fab_4781_98eb_03bd7d131c42__2 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:36,022 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:36] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__0bc5b58a_2851_4d93_bf7a_43f604765eae__0 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:36,040 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:36] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__3bf07dc1_854e_4d47_8a69_91edd36b6105__1 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:36,044 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:36] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__53999fd3_f64c_42bc_84c4_9b9a112a9f98__2 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:36,137 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:36] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__e33ced22_cdfc_4a5c_81df_3e52c8f57362__0 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:36,147 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:36] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__a479edf5_0b69_40b0_bba3_c1859a81dc93__1 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:36,150 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:36] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__a50e2833_1c13_453a_9595_ee855b84cd18__2 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:36,235 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:36] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__0b3df2a0_140c_4399_961e_21038ab04351__0 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:36,247 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:36] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__86b8c22a_c7e2_4b63_a120_0d6708c6b80a__1 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:36,250 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:36] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__16b6c738_cbd7_4fce_a21c_03014ff9f694__2 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:37,504 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:37] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__1739d8c8_dafe_4b34_924b_31c3e6a830ae__0 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:37,507 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:37] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__b6092890_0d65_4df4_bf2e_c98961e3c5f0__1 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:37,510 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:37] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__780cc0e0_3b15_4b4a_a984_7f441e69ee1d__2 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:37,564 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:37] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__8a9f7bd7_93c5_4fd5_ab06_95fd98f3036e__0 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:37,577 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:37] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__8d59c0b2_af6b_4d58_bf8f_d4398378dc90__1 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:37,581 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:37] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__91583cdc_ecb5_4e29_b6a4_14a51fb1ebf1__2 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:37,774 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:37] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__1d15f1c8_6d44_429c_a5a3_1bb20505edef__0 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:37,790 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:37] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__a6b2046e_a221_42a8_a696_d819b2ca6291__1 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:37,794 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:37] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__fd64d204_844e_45c1_bda7_c2bafef16735__2 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:37,936 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:37] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__9322569a_e0cd_4049_b454_a3da0b9a783f__0 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:37,950 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:37] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__2a574641_a40a_4742_9c86_a4f1a0e1dc3e__1 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:37,955 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:37] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__72330819_6cd7_4a2c_a022_c8b21200cf3c__2 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:38,094 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:38] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__34e551c0_fc6e_4b5c_b925_c8caa91a647e__0 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:38,119 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:38] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__1046cd47_949b_4cbd_9fb6_41f2aa56c32a__1 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:38,121 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:38] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__f3ad1453_077c_46d9_9655_80f08a3c3fb7__2 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:38,256 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:38] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__67f7941e_2e02_4fff_b7f8_512005b8e371__0 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:38,274 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:38] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__85dd5ee0_dbf1_410c_b170_b075161536f1__1 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:38,278 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:38] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__faebba45_b8e0_44d9_b178_26bdb96e7002__2 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:38,413 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:38] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__c0a558e3_c016_43cf_b9e2_ed373e040590__0 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:38,429 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:38] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__cf94806f_486a_40fd_a660_19fa5492dece__1 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:38,435 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:38] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__8c8e3b9e_f8d2_4de6_a020_7505c66a3183__2 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:38,622 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:38] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__cba43c9d_d1f4_4887_82a2_19adc7749964__0 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:38,639 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:38] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__867c1a09_046c_45e0_893f_9ee516759a88__1 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:38,644 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:38] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__3bdcfb9a_879d_4894_9fdd_ab7c08ec70d1__2 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:38,782 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:38] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__1e1f18f3_f906_427b_ba1b_1e62bc9aa0c5__0 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:38,801 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:38] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__8d228661_0157_47d9_b222_757ba79c440d__1 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:38,804 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:38] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__c82582e6_23a9_4487_a5d8_b04dfc4b74d1__2 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:38,948 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:38] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__8388a5e7_11d7_4511_938f_654054fc99ba__0 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:38,962 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:38] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__11a61a3e_bec8_4bca_b6e3_b97920c18473__1 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:38,969 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:38] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__95ae17c3_f550_4dc3_ae54_061f2969abf9__2 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:39,111 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:39] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__a20c26b0_7eb6_40ec_907c_0b9957fbbf24__0 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:39,129 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:39] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__9dd5f343_94d9_4598_a5db_7cee1601d490__1 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:39,134 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:39] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__847c4f37_5b41_489d_b272_6791f986d676__2 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:39,285 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:39] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__567f8720_aa54_41a0_a44b_6e3562469fb3__0 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:39,303 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:39] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__1217f425_079b_4dce_8b9e_33adb1a4a524__1 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:39,305 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:39] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__4b15bc92_4c02_46e3_b6e4_6a59e593e906__2 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:39,502 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:39] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__7c52af54_fae8_4005_bec4_99e9544cf32d__0 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:39,532 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:39] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__fee0cf0c_ebda_40b7_9d8a_09b08465f745__1 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:39,539 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:39] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__f3439609_710f_4223_8d51_98b5508fb785__2 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:39,761 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:39] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__9915a2ed_bffc_449b_a480_f3973d5bf3d2__0 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:39,791 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:39] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__7ccbcf0d_b48a_4042_b084_c5ffb2be6b30__1 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:39,797 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:39] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__60307005_a995_45ad_884e_e2ad60340aa4__2 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:39,973 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:39] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__0522a56f_3edd_4002_b3c6_dc816293019e__0 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:40,005 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:40] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__b54e37e8_ea9b_40d7_82da_548d749b17a7__1 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:40,011 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:40] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__9915e20c_3efe_4dc8_9be1_97b8651f921b__2 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:40,168 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:40] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__9854618d_54ca_4171_ab36_ad7b0f70b006__0 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:40,195 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:40] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__4fd05f9a_a04c_4f59_9106_8a95d83269a9__1 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:40,201 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:40] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__0d52c4b1_519f_437d_88eb_05944a341eab__2 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:40,366 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:40] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__e8845854_f49b_49d3_be16_e4d5398dad8e__0 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:40,394 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:40] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__c4ffd25c_3c78_4ea9_82fd_7a60a737b634__1 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:40,399 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:40] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__861627e1_2ba5_4a68_a4d1_c5ef3f49409f__2 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:40,563 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:40] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__5ccfab4e_998a_409b_88d5_be99dab3ae30__0 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:40,592 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:40] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__936e5150_8071_4d42_9547_087bd1fe4152__1 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:40,596 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:40] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__1af2f512_3b0c_4114_afed_5106e5868c99__2 HTTP/1.1[0m" 404 -
+2025-10-09 13:49:44,867 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 13:49:44] "POST /api/chat HTTP/1.1" 200 -
+2025-10-09 13:51:19,109 - werkzeug - INFO -  * Detected change in 'C:\\Users\\reddy\\Downloads\\project implementation\\app.py', reloading
+2025-10-09 13:51:19,115 - werkzeug - INFO -  * Detected change in 'C:\\Users\\reddy\\Downloads\\project implementation\\app.py', reloading
+2025-10-09 13:51:19,115 - werkzeug - INFO -  * Detected change in 'C:\\Users\\reddy\\Downloads\\project implementation\\app.py', reloading
+2025-10-09 13:51:21,264 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-09 13:51:31,035 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-10-09 13:51:31,035 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-10-09 13:51:34,382 - src.models.llama_model - INFO - Loading model: meta-llama/Llama-3.2-3B-Instruct
+2025-10-09 13:51:47,869 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-10-09 13:51:47,869 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-10-09 13:51:51,443 - src.models.llama_model - INFO - Loading model: meta-llama/Llama-3.2-3B-Instruct
+2025-10-09 13:51:51,890 - src.models.llama_model - ERROR - Error loading model: You are trying to access a gated repo.
+Make sure to have access to it at https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct.
+401 Client Error. (Request ID: Root=1-68e7709e-4ae1743811afb1387c8e3632;c1b40837-3279-4228-b7fc-ef5692b62bee)
+
+Cannot access gated repo for url https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct/resolve/main/config.json.
+Access to model meta-llama/Llama-3.2-3B-Instruct is restricted. You must have access to it and be authenticated to access it. Please log in.
+2025-10-09 13:51:52,357 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-10-09 13:51:52,358 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-10-09 14:18:29,347 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-10-09 14:18:29,349 - src.models.llama_model - INFO - Using Ollama model: llama3:latest
+2025-10-09 14:18:29,865 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.12.18.248:5000
+2025-10-09 14:18:29,865 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-10-09 14:18:29,890 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-09 14:18:31,205 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-10-09 14:18:31,206 - src.models.llama_model - INFO - Using Ollama model: llama3:latest
+2025-10-09 14:18:31,702 - werkzeug - WARNING -  * Debugger is active!
+2025-10-09 14:18:31,714 - werkzeug - INFO -  * Debugger PIN: 107-674-716
+2025-10-09 14:18:35,347 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 14:18:35] "GET / HTTP/1.1" 200 -
+2025-10-09 14:18:35,760 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 14:18:35] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-10-09 14:18:35,794 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 14:18:35] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-10-09 14:18:36,898 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 14:18:36] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__f107dd2f_8ed9_433d_9f51_2a49ac112b7b__0 HTTP/1.1[0m" 404 -
+2025-10-09 14:18:37,144 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 14:18:37] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__3f9de2cd_3066_4386_9ac8_7d9a4f250e44__1 HTTP/1.1[0m" 404 -
+2025-10-09 14:18:37,144 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 14:18:37] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__13602926_662a_4951_88d9_c906846ff9c5__2 HTTP/1.1[0m" 404 -
+2025-10-09 14:18:37,146 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 14:18:37] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__1ac3a0c9_00dc_41bd_9b20_0dad1d3585d7__3 HTTP/1.1[0m" 404 -
+2025-10-09 14:18:37,175 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 14:18:37] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__89c134dd_1c41_456b_9990_79e9cac12683__4 HTTP/1.1[0m" 404 -
+2025-10-09 14:18:37,198 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 14:18:37] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__f3389b2e_11a5_4c08_86a6_2bfbf1b324f3__5 HTTP/1.1[0m" 404 -
+2025-10-09 14:18:39,169 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 14:18:39] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__f28a6013_afce_4952_a694_abc9f5dec5f2__0 HTTP/1.1[0m" 404 -
+2025-10-09 14:18:39,175 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 14:18:39] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__72751fdb_b970_4d26_9640_7aae9f291f48__1 HTTP/1.1[0m" 404 -
+2025-10-09 14:18:39,190 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 14:18:39] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__7b29a8b2_95f5_4a5e_8b4f_85bc78a9342c__2 HTTP/1.1[0m" 404 -
+2025-10-09 14:18:39,343 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 14:18:39] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__e457b84b_7199_4342_8540_70b5108e4d56__0 HTTP/1.1[0m" 404 -
+2025-10-09 14:18:39,408 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 14:18:39] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__30294233_fb6d_4777_893e_6a14da28a9be__1 HTTP/1.1[0m" 404 -
+2025-10-09 14:18:39,460 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 14:18:39] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__ab780be9_8717_48e6_bf95_a0f986c4e1a5__2 HTTP/1.1[0m" 404 -
+2025-10-09 14:18:39,543 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 14:18:39] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__cc35eb80_d35d_453d_98fc_99dfe7c12f76__0 HTTP/1.1[0m" 404 -
+2025-10-09 14:18:39,563 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 14:18:39] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__f114de76_1523_4442_b401_9e6b49190c56__1 HTTP/1.1[0m" 404 -
+2025-10-09 14:18:39,585 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 14:18:39] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__804dce6f_e933_4ff8_8ca5_87783beb3328__2 HTTP/1.1[0m" 404 -
+2025-10-09 14:18:39,698 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 14:18:39] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__c1c66999_d9a6_467e_a10b_535726c853ee__0 HTTP/1.1[0m" 404 -
+2025-10-09 14:18:39,721 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 14:18:39] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__054170dc_b003_48ed_9792_51db11bceb46__1 HTTP/1.1[0m" 404 -
+2025-10-09 14:18:39,761 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 14:18:39] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__81c3f042_0339_4fd5_b3c4_4400082082dd__2 HTTP/1.1[0m" 404 -
+2025-10-09 14:18:39,860 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 14:18:39] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__29270fea_feef_4c56_889e_af3d32901023__0 HTTP/1.1[0m" 404 -
+2025-10-09 14:18:39,881 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 14:18:39] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__844ca3ab_f21b_4c50_a49a_31cf59ba126a__1 HTTP/1.1[0m" 404 -
+2025-10-09 14:18:39,900 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 14:18:39] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__5e70f73e_2459_4971_a0d1_c44b6ae5c96a__2 HTTP/1.1[0m" 404 -
+2025-10-09 14:18:40,023 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 14:18:40] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__10b7a862_2781_4c4b_a8c3_dbf29a3a6db4__0 HTTP/1.1[0m" 404 -
+2025-10-09 14:18:40,048 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 14:18:40] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__8f40127e_40da_4e06_a1b3_0ebce63045b6__1 HTTP/1.1[0m" 404 -
+2025-10-09 14:18:40,067 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 14:18:40] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__69c9e827_ec14_4553_9a65_aa94b1d01dd3__2 HTTP/1.1[0m" 404 -
+2025-10-09 14:19:00,611 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2025-10-09 14:19:00,615 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 14:19:00] "POST /api/chat HTTP/1.1" 200 -
+2025-10-09 14:37:28,826 - werkzeug - INFO -  * Detected change in 'C:\\Users\\reddy\\Downloads\\project implementation\\src\\rag\\__init__.py', reloading
+2025-10-09 14:37:29,262 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-09 14:37:31,496 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-10-09 14:37:31,497 - src.models.llama_model - INFO - Using Ollama model: llama3:latest
+2025-10-09 14:37:32,098 - werkzeug - WARNING -  * Debugger is active!
+2025-10-09 14:37:32,108 - werkzeug - INFO -  * Debugger PIN: 107-674-716
+2025-10-09 14:51:29,576 - werkzeug - INFO -  * Detected change in 'C:\\Users\\reddy\\Downloads\\project implementation\\app.py', reloading
+2025-10-09 14:51:30,327 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-09 14:51:32,099 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-10-09 14:51:32,099 - src.models.llama_model - INFO - Using Ollama model: llama3:latest
+2025-10-09 14:51:32,796 - werkzeug - WARNING -  * Debugger is active!
+2025-10-09 14:51:32,811 - werkzeug - INFO -  * Debugger PIN: 107-674-716
+2025-10-09 14:54:25,322 - werkzeug - INFO -  * Detected change in 'C:\\Users\\reddy\\Downloads\\project implementation\\src\\rag\\ingest.py', reloading
+2025-10-09 14:54:25,322 - werkzeug - INFO -  * Detected change in 'C:\\Users\\reddy\\Downloads\\project implementation\\src\\rag\\retriever.py', reloading
+2025-10-09 14:54:25,742 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-09 14:54:27,525 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-10-09 14:54:27,526 - src.models.llama_model - INFO - Using Ollama model: llama3:latest
+2025-10-09 14:54:28,204 - werkzeug - WARNING -  * Debugger is active!
+2025-10-09 14:54:28,217 - werkzeug - INFO -  * Debugger PIN: 107-674-716
+2025-10-09 15:03:04,668 - werkzeug - INFO -  * Detected change in 'C:\\Users\\reddy\\Downloads\\project implementation\\src\\config\\settings.py', reloading
+2025-10-09 15:03:04,669 - werkzeug - INFO -  * Detected change in 'C:\\Users\\reddy\\Downloads\\project implementation\\src\\models\\llama_model.py', reloading
+2025-10-09 15:03:05,515 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-09 15:03:07,317 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-10-09 15:03:07,318 - src.models.llama_model - INFO - Using Ollama model: llama3:latest
+2025-10-09 15:03:07,977 - werkzeug - WARNING -  * Debugger is active!
+2025-10-09 15:03:07,994 - werkzeug - INFO -  * Debugger PIN: 107-674-716
+2025-10-09 15:08:23,247 - werkzeug - INFO -  * Detected change in 'C:\\Users\\reddy\\Downloads\\project implementation\\src\\models\\model.py', reloading
+2025-10-09 15:08:23,791 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-09 15:08:25,102 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-10-09 15:08:25,102 - src.models.llama_model - INFO - Using Ollama model: llama3:latest
+2025-10-09 15:08:25,585 - werkzeug - WARNING -  * Debugger is active!
+2025-10-09 15:08:25,595 - werkzeug - INFO -  * Debugger PIN: 107-674-716
+2025-10-09 15:08:40,701 - werkzeug - INFO -  * Detected change in 'C:\\Users\\reddy\\Downloads\\project implementation\\src\\data\\faq_database.py', reloading
+2025-10-09 15:08:40,741 - werkzeug - INFO -  * Detected change in 'C:\\Users\\reddy\\Downloads\\project implementation\\src\\utils\\faq_matcher.py', reloading
+2025-10-09 15:08:40,750 - werkzeug - INFO -  * Detected change in 'C:\\Users\\reddy\\Downloads\\project implementation\\src\\utils\\__init__.py', reloading
+2025-10-09 15:08:40,761 - werkzeug - INFO -  * Detected change in 'C:\\Users\\reddy\\Downloads\\project implementation\\src\\models\\__init__.py', reloading
+2025-10-09 15:08:40,783 - werkzeug - INFO -  * Detected change in 'C:\\Users\\reddy\\Downloads\\project implementation\\src\\data\\__init__.py', reloading
+2025-10-09 15:08:40,795 - werkzeug - INFO -  * Detected change in 'C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\\Lib\\argparse.py', reloading
+2025-10-09 15:08:41,011 - werkzeug - INFO -  * Detected change in 'C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\\Lib\\email\\policy.py', reloading
+2025-10-09 15:08:41,012 - werkzeug - INFO -  * Detected change in 'C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\\Lib\\email\\headerregistry.py', reloading
+2025-10-09 15:08:41,015 - werkzeug - INFO -  * Detected change in 'C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\\Lib\\email\\_header_value_parser.py', reloading
+2025-10-09 15:08:41,019 - werkzeug - INFO -  * Detected change in 'C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\\Lib\\email\\contentmanager.py', reloading
+2025-10-09 15:08:41,306 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-09 15:08:42,618 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-10-09 15:08:42,618 - src.models.llama_model - INFO - Using Ollama model: llama3:latest
+2025-10-09 15:08:43,077 - werkzeug - WARNING -  * Debugger is active!
+2025-10-09 15:08:43,089 - werkzeug - INFO -  * Debugger PIN: 107-674-716
+2025-10-09 15:13:01,755 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-10-09 15:13:01,755 - src.models.llama_model - INFO - Using Ollama model: llama3:latest
+2025-10-09 15:13:02,248 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.12.18.248:5000
+2025-10-09 15:13:02,248 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-10-09 15:13:02,256 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-09 15:13:03,637 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-10-09 15:13:03,637 - src.models.llama_model - INFO - Using Ollama model: llama3:latest
+2025-10-09 15:13:04,125 - werkzeug - WARNING -  * Debugger is active!
+2025-10-09 15:13:04,135 - werkzeug - INFO -  * Debugger PIN: 107-674-716
+2025-10-09 15:13:12,125 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:13:12] "GET / HTTP/1.1" 200 -
+2025-10-09 15:13:12,127 - werkzeug - INFO -  * Detected change in 'C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\\Lib\\encodings\\unicode_escape.py', reloading
+2025-10-09 15:13:12,395 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:13:12] "GET /static/css/style.css HTTP/1.1" 200 -
+2025-10-09 15:13:12,422 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:13:12] "GET /static/js/script.js HTTP/1.1" 200 -
+2025-10-09 15:13:12,664 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-09 15:13:14,207 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-10-09 15:13:14,207 - src.models.llama_model - INFO - Using Ollama model: llama3:latest
+2025-10-09 15:13:14,854 - werkzeug - WARNING -  * Debugger is active!
+2025-10-09 15:13:14,866 - werkzeug - INFO -  * Debugger PIN: 107-674-716
+2025-10-09 15:13:14,923 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:13:14] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__c8f71c2e_4552_4a9a_88b3_ba82291da501__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:13:14,924 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:13:14] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__0c27d06a_be7f_4898_87e2_1d0fa570f903__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:13:14,927 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:13:14] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__1b4144b9_6362_408c_9495_78fec8173a01__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:13:14,928 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:13:14] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__d0386309_32eb_4dde_ab0c_619e5b302cc0__3 HTTP/1.1[0m" 404 -
+2025-10-09 15:13:14,930 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:13:14] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__9ded6a50_487c_4b6d_ab74_11a83bccf2f7__4 HTTP/1.1[0m" 404 -
+2025-10-09 15:13:14,933 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:13:14] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__1fcb56d2_3a39_4d14_8375_683db1302575__5 HTTP/1.1[0m" 404 -
+2025-10-09 15:13:16,176 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:13:16] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__b1dd92ef_ead1_49a8_ac5b_e5f9f7d8bc0a__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:13:16,208 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:13:16] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__8fec8859_3b66_44c6_927a_63e88e7047c5__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:13:16,243 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:13:16] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__6a1e246b_c4f1_44e6_bf13_e27d9b49a305__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:13:16,450 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:13:16] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__aae87ff8_cb05_4781_8cad_8040b2ce0ec9__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:13:16,452 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:13:16] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__98572523_f63e_4963_8232_e6ed92dd3ad4__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:13:16,453 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:13:16] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__a146b2d8_d1e8_4249_8574_2baf8fdc6652__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:13:16,558 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:13:16] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__a26c9527_c9a9_4b3e_bbbd_1d5965de4eac__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:13:16,608 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:13:16] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__cdab5aea_af33_4953_b8a5_b95955520dd8__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:13:16,692 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:13:16] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__5d74fd49_ba30_4626_b102_468d5a8a7bda__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:13:16,806 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:13:16] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__d612fa4f_800f_47a5_a288_aed209ac7845__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:13:16,831 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:13:16] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__845158be_35e0_4488_9de7_e44168cc9dc2__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:13:16,855 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:13:16] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__d6fc3c3c_b228_408d_845b_cee3899fdfa0__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:13:16,975 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:13:16] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__a2693b14_c77f_4466_bad8_f2a92657b36f__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:13:16,996 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:13:16] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__8e9d1084_949e_4769_ab87_5bfc4c500b13__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:13:17,017 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:13:17] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__78fbbfe6_4845_4fef_9275_d274eecc5225__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:13:17,148 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:13:17] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__71864f5f_f81e_4a86_ab49_26d0949f9c6b__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:13:17,169 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:13:17] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__4caa28cc_f3f5_46b3_a4c6_a10e08f01ebd__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:13:17,192 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:13:17] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__aa854625_f21a_4ad0_bb1f_46652070eb4e__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:13:23,716 - werkzeug - INFO -  * Detected change in 'C:\\Users\\reddy\\Downloads\\project implementation\\src\\utils\\preprocessor.py', reloading
+2025-10-09 15:13:24,674 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-09 15:13:25,993 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-10-09 15:13:25,993 - src.models.llama_model - INFO - Using Ollama model: llama3:latest
+2025-10-09 15:13:26,477 - werkzeug - WARNING -  * Debugger is active!
+2025-10-09 15:13:26,486 - werkzeug - INFO -  * Debugger PIN: 107-674-716
+2025-10-09 15:17:44,214 - werkzeug - INFO -  * Detected change in 'C:\\Users\\reddy\\Downloads\\project implementation\\src\\config\\settings.py', reloading
+2025-10-09 15:17:44,215 - werkzeug - INFO -  * Detected change in 'C:\\Users\\reddy\\Downloads\\project implementation\\src\\config\\settings.py', reloading
+2025-10-09 15:17:44,215 - werkzeug - INFO -  * Detected change in 'C:\\Users\\reddy\\Downloads\\project implementation\\src\\config\\settings.py', reloading
+2025-10-09 15:17:45,177 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-09 15:20:37,496 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-10-09 15:20:37,497 - src.models.llama_model - INFO - Using Ollama model: llama3:latest
+2025-10-09 15:20:37,995 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.12.18.248:5000
+2025-10-09 15:20:37,995 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-10-09 15:20:38,008 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-09 15:20:39,490 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-10-09 15:20:39,490 - src.models.llama_model - INFO - Using Ollama model: llama3:latest
+2025-10-09 15:20:40,005 - werkzeug - WARNING -  * Debugger is active!
+2025-10-09 15:20:40,016 - werkzeug - INFO -  * Debugger PIN: 107-674-716
+2025-10-09 15:20:43,820 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:20:43] "GET / HTTP/1.1" 200 -
+2025-10-09 15:20:44,107 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:20:44] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-10-09 15:20:44,132 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:20:44] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-10-09 15:20:45,429 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:20:45] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__d3773544_2a03_4de5_a80c_9b5e0205f6a3__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:20:45,454 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:20:45] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__7d9c2ade_5b5c_4f59_93c6_18c1447f5162__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:20:45,483 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:20:45] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__65a0735c_a3b0_4b68_9ea1_c5a7741a7cee__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:20:45,685 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:20:45] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__4ffd1e44_a3af_446d_9d47_b74d6caaf84e__3 HTTP/1.1[0m" 404 -
+2025-10-09 15:20:45,713 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:20:45] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__124d02a6_7d48_49f8_8cd6_0a4bc6152e83__4 HTTP/1.1[0m" 404 -
+2025-10-09 15:20:45,741 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:20:45] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__27907e5c_361d_445e_8d1e_481a73aced09__5 HTTP/1.1[0m" 404 -
+2025-10-09 15:20:47,860 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:20:47] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__9e1cd8a2_2193_4897_81ab_81ad92ea4fe0__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:20:47,886 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:20:47] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__d1040053_ef5e_467d_b211_ec08f2646ab4__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:20:47,920 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:20:47] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__5dcdc3bb_6edd_4245_8553_ae02ad8216bd__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:20:48,049 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:20:48] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__04eac6a0_5852_426f_a353_e68a7db78268__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:20:48,107 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:20:48] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__a8c91b29_4306_44b5_97c1_a9f62fb6224c__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:20:48,126 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:20:48] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__a53dcc1a_dc71_48eb_8104_453040783fc5__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:20:48,275 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:20:48] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__2baf0c69_b5a0_4746_b23b_802ca7092916__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:20:48,300 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:20:48] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__98a742b0_ca2c_461a_98af_3ef458123de5__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:20:48,321 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:20:48] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__c1a93735_68ee_4f21_abf6_cb366be0d250__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:20:48,438 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:20:48] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__26e691f0_0e3b_4a2e_81a5_baa6d3295d9e__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:20:48,467 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:20:48] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__aa3d394a_1461_430d_8485_3746a1d9757f__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:20:48,493 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:20:48] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__099cbfe0_e778_4cb4_b6ec_42ef5e09b0be__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:20:48,610 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:20:48] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__8ad19d6d_8b68_4c78_83c7_92d8c5d9bc72__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:20:48,641 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:20:48] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__d6334e28_1adc_4bc4_9bb8_1d37cd29889e__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:20:48,665 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:20:48] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__6357dab7_e46f_4592_b7a8_06843640a9fe__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:20:48,787 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:20:48] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__1bf11f6e_8a93_49ce_9ac4_7b6fa74efbf1__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:20:48,823 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:20:48] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__06c9126e_0997_4848_8464_b34afdead412__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:20:48,845 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:20:48] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__00d4a4fd_3b6e_4e87_95a5_0d63e2080d38__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:21:33,903 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-10-09 15:21:33,903 - src.models.llama_model - INFO - Using Ollama model: llama3:latest
+2025-10-09 15:21:34,385 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.12.18.248:5000
+2025-10-09 15:21:34,385 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-10-09 15:21:34,394 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-09 15:21:35,661 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-10-09 15:21:35,662 - src.models.llama_model - INFO - Using Ollama model: llama3:latest
+2025-10-09 15:21:36,127 - werkzeug - WARNING -  * Debugger is active!
+2025-10-09 15:21:36,137 - werkzeug - INFO -  * Debugger PIN: 107-674-716
+2025-10-09 15:22:08,668 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:22:08] "GET / HTTP/1.1" 200 -
+2025-10-09 15:22:08,898 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:22:08] "GET /static/css/style.css HTTP/1.1" 200 -
+2025-10-09 15:22:08,924 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:22:08] "GET /static/js/script.js HTTP/1.1" 200 -
+2025-10-09 15:22:10,201 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:22:10] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__00271f46_229f_4c91_a515_8ddf89bf42cf__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:22:10,226 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:22:10] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__57e93b87_ac8e_4d68_a4e2_d4edb69f43f5__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:22:10,254 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:22:10] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__197fea37_908e_4a84_a36a_9dba2a4b4034__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:22:10,441 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:22:10] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__6f740edb_6288_4aad_8bd1_3e4df6397741__3 HTTP/1.1[0m" 404 -
+2025-10-09 15:22:10,464 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:22:10] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__874cb6ce_6fff_4295_a1ca_757fe10ba24a__4 HTTP/1.1[0m" 404 -
+2025-10-09 15:22:10,489 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:22:10] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__1df7d11c_00fb_4a56_9fd7_1008857834b3__5 HTTP/1.1[0m" 404 -
+2025-10-09 15:22:12,505 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:22:12] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__cb054b85_cae3_495d_865a_0f9fb800d6f7__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:22:12,533 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:22:12] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__d76d6aaf_dcbf_48c2_837c_0c1d039bf227__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:22:12,567 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:22:12] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__ccee2894_0f8d_4900_9c68_d6a77704e821__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:22:12,721 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:22:12] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__a6a0011b_88a8_4f73_84ea_ea94b3375421__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:22:12,805 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:22:12] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__549fa13c_8dc1_4ecd_88ec_430fb17e6062__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:22:12,817 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:22:12] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__d2569af3_ae13_426d_83ad_f141bb4262ed__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:22:12,921 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:22:12] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__791b2275_7fe7_43d1_af81_1e7cb124a836__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:22:12,944 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:22:12] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__1dfa83fc_120f_4e1a_b689_1112c7d1093a__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:22:12,966 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:22:12] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__0f45b6e9_2859_4cd1_91a6_bfc532d65dde__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:22:13,081 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:22:13] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__7c69a243_dcdf_4717_b670_5e218bb977ee__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:22:13,105 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:22:13] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__b376a597_cd79_42b3_8479_f05dc221a026__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:22:13,125 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:22:13] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__1f046538_cdff_481d_bf8e_1054fed13fcb__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:22:13,248 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:22:13] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__b3238553_351c_4bc5_9a69_34e7715a478d__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:22:13,270 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:22:13] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__e8c870f5_aa27_4257_9859_ea124b90a786__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:22:13,292 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:22:13] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__d4ccc0db_bdf6_4709_aa90_f482bbf427d1__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:22:13,409 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:22:13] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__5d994592_a575_4045_bf82_22860990eef1__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:22:13,432 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:22:13] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__fee93637_db58_4039_93a2_9dae1184888e__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:22:13,452 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:22:13] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__e8734479_36d0_47cf_8146_439f7dea5514__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:22:30,789 - werkzeug - INFO -  * Detected change in 'C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\\Lib\\optparse.py', reloading
+2025-10-09 15:22:30,822 - werkzeug - INFO -  * Detected change in 'C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\\Lib\\glob.py', reloading
+2025-10-09 15:22:30,877 - werkzeug - INFO -  * Detected change in 'C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\\Lib\\logging\\handlers.py', reloading
+2025-10-09 15:22:31,287 - werkzeug - INFO -  * Detected change in 'C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\\Lib\\shlex.py', reloading
+2025-10-09 15:22:31,313 - werkzeug - INFO -  * Detected change in 'C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\\Lib\\logging\\config.py', reloading
+2025-10-09 15:22:31,409 - werkzeug - INFO -  * Detected change in 'C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\\Lib\\http\\cookies.py', reloading
+2025-10-09 15:22:32,224 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-09 15:22:34,255 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-10-09 15:22:34,255 - src.models.llama_model - INFO - Using Ollama model: llama3:latest
+2025-10-09 15:22:36,748 - werkzeug - WARNING -  * Debugger is active!
+2025-10-09 15:22:36,756 - werkzeug - INFO -  * Debugger PIN: 107-674-716
+2025-10-09 15:22:42,138 - werkzeug - INFO -  * Detected change in 'C:\\Users\\reddy\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python312\\site-packages\\flask\\__init__.py', reloading
+2025-10-09 15:22:42,458 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-09 15:22:44,261 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-10-09 15:22:44,261 - src.models.llama_model - INFO - Using Ollama model: llama3:latest
+2025-10-09 15:22:44,270 - werkzeug - WARNING -  * Debugger is active!
+2025-10-09 15:22:44,280 - werkzeug - INFO -  * Debugger PIN: 107-674-716
+2025-10-09 15:27:37,730 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-10-09 15:27:37,731 - src.models.llama_model - INFO - Using Ollama model: llama3:latest
+2025-10-09 15:27:37,758 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.12.18.248:5000
+2025-10-09 15:27:37,758 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-10-09 15:27:37,776 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-09 15:27:39,326 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-10-09 15:27:39,327 - src.models.llama_model - INFO - Using Ollama model: llama3:latest
+2025-10-09 15:27:39,336 - werkzeug - WARNING -  * Debugger is active!
+2025-10-09 15:27:39,349 - werkzeug - INFO -  * Debugger PIN: 107-674-716
+2025-10-09 15:27:46,735 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:27:46] "GET / HTTP/1.1" 200 -
+2025-10-09 15:27:47,010 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:27:47] "GET /static/css/style.css HTTP/1.1" 200 -
+2025-10-09 15:27:47,014 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:27:47] "GET /static/js/script.js HTTP/1.1" 200 -
+2025-10-09 15:27:48,631 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:27:48] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__7129162b_9d48_4b04_915f_9d301f6b62a5__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:27:48,654 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:27:48] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__a735893f_5afb_47a1_8ba3_7f84e34a8f69__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:27:48,678 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:27:48] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__dae1ca61_c552_4124_a34d_88f28da597b2__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:27:48,864 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:27:48] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__a3396067_eaab_411f_8a3d_28f7cdf22382__3 HTTP/1.1[0m" 404 -
+2025-10-09 15:27:48,900 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:27:48] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__7c6c622e_34a3_4e5b_ae5f_239d570d297a__4 HTTP/1.1[0m" 404 -
+2025-10-09 15:27:48,925 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:27:48] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__b5d41f07_4267_4511_a8c7_235f529c0566__5 HTTP/1.1[0m" 404 -
+2025-10-09 15:27:50,868 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:27:50] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__6d6d9fd0_d365_42e2_91f8_6e08822a4449__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:27:50,870 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:27:50] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__c0108017_5c0e_4a19_816d_04b9feb99ee9__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:27:50,871 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:27:50] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__3eafaa57_8178_4843_b7fb_5ddb9307aeec__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:27:50,952 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:27:50] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__adbc4a5e_2f72_4ec0_b5b9_c54c3a2769f0__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:27:50,975 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:27:50] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__a6f27e98_c94f_4a81_bf23_aed97e42fb4f__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:27:51,021 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:27:51] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__115c4108_062b_4db1_bc62_aa7ae27719cc__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:27:51,111 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:27:51] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__0246e69b_09ef_45ac_a6a4_f25dc3247112__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:27:51,151 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:27:51] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__848f6d8b_2cd6_412a_853b_a64d7e1a65aa__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:27:51,173 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:27:51] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__640bb4a1_852b_4a65_bb79_e9c5f54db10d__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:27:51,311 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:27:51] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__c736a564_ff2d_4a58_b10c_ed79bebec6be__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:27:51,334 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:27:51] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__872e2b09_c595_47d2_8a25_44df0d72eb6d__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:27:51,355 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:27:51] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__2f979f6e_e363_4e04_be5f_b01b18afe17c__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:27:51,460 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:27:51] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__141f3f78_3897_4381_a994_b8d655b69037__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:27:51,488 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:27:51] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__f1637467_c632_4af8_b8ec_d7683960380d__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:27:51,508 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:27:51] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__9f033be6_b3c3_4761_88c1_b9e3284bd24d__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:27:51,630 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:27:51] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__fc37c8a2_d737_4886_9e31_51fb5a0292da__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:27:51,653 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:27:51] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__52c84467_0779_40ec_aa3f_d2d917c98115__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:27:51,676 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:27:51] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__a5db2e01_969d_4178_b7d2_76462fd8397c__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:28:37,186 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2025-10-09 15:28:37,190 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:28:37] "POST /api/chat HTTP/1.1" 200 -
+2025-10-09 15:30:42,623 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-10-09 15:30:42,623 - src.models.llama_model - INFO - Using Ollama model: llama3:latest
+2025-10-09 15:30:42,650 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.12.18.248:5000
+2025-10-09 15:30:42,650 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-10-09 15:30:42,667 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-09 15:30:44,275 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-10-09 15:30:44,275 - src.models.llama_model - INFO - Using Ollama model: llama3:latest
+2025-10-09 15:30:44,285 - werkzeug - WARNING -  * Debugger is active!
+2025-10-09 15:30:44,295 - werkzeug - INFO -  * Debugger PIN: 107-674-716
+2025-10-09 15:31:51,112 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:31:51] "GET / HTTP/1.1" 200 -
+2025-10-09 15:31:51,200 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:31:51] "GET /static/css/style.css HTTP/1.1" 200 -
+2025-10-09 15:31:51,220 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:31:51] "GET /static/js/script.js HTTP/1.1" 200 -
+2025-10-09 15:31:53,047 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:31:53] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__f581b8f5_b9ac_4811_bddf_97e8859bf903__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:31:53,069 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:31:53] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__039ec82d_a6b0_4ed1_b70a_91953a2477f3__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:31:53,095 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:31:53] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__9b63ac9e_e490_4374_8da7_d747d6eeb624__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:31:53,274 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:31:53] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__985aa563_a3b2_4b69_b0d3_7b3e6b77a556__3 HTTP/1.1[0m" 404 -
+2025-10-09 15:31:53,295 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:31:53] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__09a411a7_655a_4bed_b5d9_2aff1d5b64b5__4 HTTP/1.1[0m" 404 -
+2025-10-09 15:31:53,316 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:31:53] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__afbd1bba_2041_4011_b6fd_e356f7d6e7a5__5 HTTP/1.1[0m" 404 -
+2025-10-09 15:31:55,305 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:31:55] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__eebe054a_3660_4b47_8e4f_22de745899dc__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:31:55,306 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:31:55] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__df811a29_8de5_48d9_b3c6_c340221d4c3c__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:31:55,316 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:31:55] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__bdfe384f_e644_4fc9_a8c6_8017e2849a1a__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:31:55,456 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:31:55] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__28f1122c_3843_4819_8c8f_6d6369a9ac96__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:31:55,531 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:31:55] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__23bea779_b725_4cb2_8aff_86e774aaa2dc__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:31:55,554 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:31:55] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__96a8ec3d_c30f_40b2_a7d9_a137b1be6a85__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:31:55,674 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:31:55] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__00b268f7_5f5a_4ce6_b847_38677f25dc91__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:31:55,696 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:31:55] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__97f72f06_c074_4cff_a37e_ae36747e9fec__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:31:55,717 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:31:55] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__f4d8a220_2a06_4df5_b8ec_05984a602e4a__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:31:55,837 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:31:55] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__1bd8c29e_694d_40db_878c_16180435e59e__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:31:55,860 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:31:55] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__b174f178_0232_48d2_8165_945678dbddf6__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:31:55,880 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:31:55] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__12bdd283_2ff1_4a00_a73b_0da9f49a6af0__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:31:56,065 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:31:56] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__70bacd91_73a4_416f_a12d_97b8ab305045__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:31:56,085 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:31:56] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__8f89623e_a546_47a2_aa1f_ac6b811007c7__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:31:56,108 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:31:56] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__9b36823e_bef4_4a34_a665_1e35d63d62a0__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:31:56,233 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:31:56] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__24b8624a_46ec_468e_9442_cafd48642e99__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:31:56,256 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:31:56] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__9054fcf4_20ff_4f6a_a24c_d876eade9d5c__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:31:56,276 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:31:56] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__1fae8d79_9f43_415e_85e6_cb5d32e53124__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:33:01,008 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-10-09 15:33:01,008 - src.models.llama_model - INFO - Using Ollama model: llama3:latest
+2025-10-09 15:33:01,034 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.12.18.248:5000
+2025-10-09 15:33:01,035 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-10-09 15:33:01,051 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-09 15:33:02,651 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-10-09 15:33:02,651 - src.models.llama_model - INFO - Using Ollama model: llama3:latest
+2025-10-09 15:33:02,661 - werkzeug - WARNING -  * Debugger is active!
+2025-10-09 15:33:02,671 - werkzeug - INFO -  * Debugger PIN: 107-674-716
+2025-10-09 15:33:03,931 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:33:03] "GET / HTTP/1.1" 200 -
+2025-10-09 15:33:04,169 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:33:04] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-10-09 15:33:04,208 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:33:04] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-10-09 15:33:06,298 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:33:06] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__d397b66e_494c_47ba_acc9_b4b2b396ed45__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:33:06,325 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:33:06] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__70214b91_70a2_4fce_a4e3_e1407fedd999__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:33:06,347 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:33:06] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__c60d4998_04c3_4312_af27_1cea05be80d5__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:33:06,524 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:33:06] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__63c1e1e7_8890_4329_b4fd_c318c59b34dc__3 HTTP/1.1[0m" 404 -
+2025-10-09 15:33:06,554 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:33:06] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__ea578a53_a2aa_48f6_99f8_691441a58a37__4 HTTP/1.1[0m" 404 -
+2025-10-09 15:33:06,574 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:33:06] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__ffaa9c87_be7a_41d9_8c70_86525365389d__5 HTTP/1.1[0m" 404 -
+2025-10-09 15:33:08,561 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:33:08] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__48d8e6db_0070_47ff_bf90_c94f4ad7b8df__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:33:08,562 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:33:08] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__4bd600e8_0b89_416e_9fd1_b17eddbf2dc6__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:33:08,563 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:33:08] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__5e227d5b_6597_421f_b95f_0f38e7b3f2f0__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:33:08,693 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:33:08] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__8b5b4be9_839d_4496_b1bb_e0283ef2061c__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:33:08,758 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:33:08] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__12157c6a_2718_4cbf_b997_4940ff0285fc__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:33:08,804 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:33:08] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__77e12e17_56c6_49fe_9d40_76166433889c__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:33:08,930 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:33:08] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__ef66ca84_7e4b_4c37_aab1_fe4fff341d57__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:33:08,959 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:33:08] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__e5fa02bd_f0ea_42a6_9661_cb8a579aca3e__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:33:08,985 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:33:08] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__e327cf63_caa7_4f67_aa29_99baa2833942__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:33:09,185 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:33:09] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__f9bc9f83_46f9_4a30_b904_0efb1bfc49e2__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:33:09,214 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:33:09] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__4827903b_0dd9_40fa_b4cb_2d976c8fd776__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:33:09,246 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:33:09] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__805bc625_a28b_47a1_a6d7_760ea1c3af29__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:33:09,362 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:33:09] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__a8f75743_57c2_497b_aebd_81057eefde3a__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:33:09,385 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:33:09] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__c4ed2ee2_4f3e_428f_a61c_19f00c14078b__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:33:09,414 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:33:09] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__62e96c86_f597_41ca_87e7_2856cba0f517__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:33:09,528 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:33:09] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__32afe510_ccc7_4a50_9843_6c41de813f8b__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:33:09,553 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:33:09] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__c470fe6e_3847_474d_a33c_21d4fee20542__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:33:09,592 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:33:09] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__28784c53_5ec4_4d46_905a_8ecc9789f409__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:36:14,007 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-10-09 15:36:14,007 - src.models.llama_model - INFO - Using Ollama model: llama3:latest
+2025-10-09 15:36:14,026 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.12.18.248:5000
+2025-10-09 15:36:14,026 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-10-09 15:36:14,035 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-09 15:36:15,657 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-10-09 15:36:15,657 - src.models.llama_model - INFO - Using Ollama model: llama3:latest
+2025-10-09 15:36:15,667 - werkzeug - WARNING -  * Debugger is active!
+2025-10-09 15:36:15,683 - werkzeug - INFO -  * Debugger PIN: 107-674-716
+2025-10-09 15:36:17,965 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:36:17] "GET / HTTP/1.1" 200 -
+2025-10-09 15:36:18,187 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:36:18] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-10-09 15:36:18,211 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:36:18] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-10-09 15:36:19,552 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:36:19] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__b0bdeae8_c6dd_446c_b63d_0e5b3b495db5__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:36:19,572 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:36:19] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__214f741b_713f_4dbd_9059_b7d0a00c96b6__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:36:19,593 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:36:19] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__dae53704_114a_4596_94d9_859f38d717a3__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:36:19,777 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:36:19] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__e30c4959_a01c_435d_865d_bfeeb4b371e3__3 HTTP/1.1[0m" 404 -
+2025-10-09 15:36:19,811 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:36:19] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__2cf98f70_318e_44f9_98b9_39b2c7981e61__4 HTTP/1.1[0m" 404 -
+2025-10-09 15:36:19,834 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:36:19] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__390ce4a8_78e7_4b8a_863a_c8ef8709ec50__5 HTTP/1.1[0m" 404 -
+2025-10-09 15:36:21,711 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:36:21] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__b8b48b7b_2b8b_4109_87aa_c110622cca75__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:36:21,712 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:36:21] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__04ba3359_7a8a_47e2_a0db_d6408c0caca4__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:36:21,714 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:36:21] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__62495e7a_b326_442c_a89f_2f5a44ea4e04__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:36:21,763 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:36:21] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__f8f6095f_c64b_426c_ae0f_c512629e355d__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:36:21,787 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:36:21] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__dd77a480_7fa5_46f8_9b6c_b27c5a976255__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:36:21,838 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:36:21] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__3f724df4_559f_4a2e_89fc_5773ee93f82d__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:36:21,943 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:36:21] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__9af93354_a05a_4ede_ac07_515fe85f2c2e__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:36:22,009 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:36:22] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__b52e5437_2aca_43e4_9dab_f5894c431245__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:36:22,012 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:36:22] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__1ab81135_5f8b_42e6_aa3e_6217c21721a5__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:36:22,148 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:36:22] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__e87dbfe6_e0c7_43c5_b544_02ba5a3d0a9b__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:36:22,169 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:36:22] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__cbeb549c_70a8_4a39_b1e7_0ff50518c582__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:36:22,195 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:36:22] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__f1a8c8bf_56e5_4fba_ba31_5144cb41f5b0__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:36:22,299 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:36:22] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__3143eaa3_0e66_4f85_aefd_a2ef6a972a8f__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:36:22,329 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:36:22] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__93f3a7a4_8f30_403c_a8d8_dba33a544c7d__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:36:22,349 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:36:22] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__c8c4766d_4872_4e54_9c22_48b71e87ef4b__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:36:22,468 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:36:22] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__227af71c_378d_4b1e_ade8_066638d4a3e5__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:36:22,491 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:36:22] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__589114bb_5170_4a10_b682_c9e00c793776__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:36:22,510 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:36:22] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__5969c352_216a_48d4_97ee_421be54e9eb2__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:38:20,847 - werkzeug - INFO -  * Detected change in 'C:\\Users\\reddy\\Downloads\\project implementation\\src\\rag\\__init__.py', reloading
+2025-10-09 15:38:20,902 - werkzeug - INFO -  * Detected change in 'C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\\Lib\\encodings\\__init__.py', reloading
+2025-10-09 15:38:20,904 - werkzeug - INFO -  * Detected change in 'C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\\Lib\\encodings\\aliases.py', reloading
+2025-10-09 15:38:20,904 - werkzeug - INFO -  * Detected change in 'C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\\Lib\\encodings\\utf_8.py', reloading
+2025-10-09 15:38:20,907 - werkzeug - INFO -  * Detected change in 'C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\\Lib\\encodings\\utf_8_sig.py', reloading
+2025-10-09 15:38:20,913 - werkzeug - INFO -  * Detected change in 'C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\\Lib\\types.py', reloading
+2025-10-09 15:38:20,913 - werkzeug - INFO -  * Detected change in 'C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\\Lib\\importlib\\__init__.py', reloading
+2025-10-09 15:38:20,915 - werkzeug - INFO -  * Detected change in 'C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\\Lib\\warnings.py', reloading
+2025-10-09 15:38:21,175 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-09 15:38:22,814 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-10-09 15:38:22,814 - src.models.llama_model - INFO - Using Ollama model: llama3:latest
+2025-10-09 15:38:22,824 - werkzeug - WARNING -  * Debugger is active!
+2025-10-09 15:38:22,833 - werkzeug - INFO -  * Debugger PIN: 107-674-716
+2025-10-09 15:38:47,726 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-10-09 15:38:47,727 - src.models.llama_model - INFO - Using Ollama model: llama3:latest
+2025-10-09 15:38:47,745 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.12.18.248:5000
+2025-10-09 15:38:47,745 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-10-09 15:38:47,754 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-09 15:38:49,323 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-10-09 15:38:49,323 - src.models.llama_model - INFO - Using Ollama model: llama3:latest
+2025-10-09 15:38:49,333 - werkzeug - WARNING -  * Debugger is active!
+2025-10-09 15:38:49,343 - werkzeug - INFO -  * Debugger PIN: 107-674-716
+2025-10-09 15:38:51,328 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:38:51] "GET / HTTP/1.1" 200 -
+2025-10-09 15:38:51,599 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:38:51] "GET /static/css/style.css HTTP/1.1" 200 -
+2025-10-09 15:38:51,623 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:38:51] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-10-09 15:38:52,814 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:38:52] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__8c5b9888_b1c3_45ae_b42c_a093fe1e176f__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:38:52,835 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:38:52] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__dcf59c24_65a7_47d5_8609_6753ffed8065__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:38:52,864 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:38:52] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__d7265b97_01b9_4a06_a65b_c8a85a30ee79__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:38:53,035 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:38:53] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__6e7efafd_d9b7_400b_b79b_87a010103252__3 HTTP/1.1[0m" 404 -
+2025-10-09 15:38:53,057 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:38:53] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__a5ddd42d_679d_4609_879d_5f47b98e4e33__4 HTTP/1.1[0m" 404 -
+2025-10-09 15:38:53,078 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:38:53] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__5fb8767b_4f11_481f_92fd_e20ee31b0e21__5 HTTP/1.1[0m" 404 -
+2025-10-09 15:38:54,820 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:38:54] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__9966d2b4_bf0a_43dd_b84b_e014494bbeb1__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:38:54,840 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:38:54] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__4468f551_3a16_4125_a712_8983ac410227__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:38:54,874 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:38:54] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__48f962e5_4075_4cc9_b418_a2c48ddb483d__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:38:55,005 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:38:55] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__84bee7f2_4f8f_4440_923a_2fa52a79b8e3__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:38:55,044 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:38:55] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__eb993b5a_759c_48b2_9eab_e955c7fa719f__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:38:55,107 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:38:55] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__e7be345a_e32a_4ddf_b507_d5b69fcab3b4__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:38:55,203 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:38:55] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__22bcb7cb_5c9e_4230_a0f2_5e9326932a40__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:38:55,226 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:38:55] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__9deb7d4c_151f_4254_b1b5_7ddbc5db20c5__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:38:55,246 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:38:55] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__f69f66b8_6efc_4128_bbf1_26505cb493ec__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:38:55,362 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:38:55] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__40c98be5_9212_4cb0_83f4_f7611521d1b8__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:38:55,384 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:38:55] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__14a1724d_6739_4e7f_b67c_6496bf2f117e__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:38:55,408 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:38:55] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__fe141bfd_5994_4a0f_96c6_3b5657c8bd39__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:38:55,609 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:38:55] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__7c18b986_fd75_4af9_9f0b_46e4b4209f0f__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:38:55,639 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:38:55] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__6ee4fa99_0629_48d6_9cd0_cdb5dc0abc8a__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:38:55,652 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:38:55] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__67c7939d_f620_4f0d_80a2_c830e7d3031c__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:38:55,762 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:38:55] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__583eb366_0920_40a5_8c99_42412ebc6e8a__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:38:55,782 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:38:55] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__39c1531a_f55c_4786_a8af_8361c68b14a2__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:38:55,802 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:38:55] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__4c0d064e_2353_46b9_afe8_b6f5b4c0eceb__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:39:11,331 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:39:11] "GET / HTTP/1.1" 200 -
+2025-10-09 15:39:11,433 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:39:11] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-10-09 15:39:11,442 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:39:11] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-10-09 15:39:12,884 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:39:12] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__99774921_60f5_4399_bb85_6ad32a3c54d4__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:39:12,906 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:39:12] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__e82ecdce_13c4_4ef5_a5d4_9673ba63c87a__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:39:12,930 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:39:12] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__0b863ad1_b640_4175_ada1_a80f7fa191ed__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:39:13,112 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:39:13] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__f58df05d_6e70_4466_964d_8290b90c187f__3 HTTP/1.1[0m" 404 -
+2025-10-09 15:39:13,140 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:39:13] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__2ac31291_ef88_45b6_abb5_4e3ad925e20e__4 HTTP/1.1[0m" 404 -
+2025-10-09 15:39:13,164 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:39:13] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__00f62642_08f1_44e4_a4c8_c0c532bc4e14__5 HTTP/1.1[0m" 404 -
+2025-10-09 15:39:15,055 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:39:15] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__1c6a18df_21b4_4978_9ef8_8dfcaea8c628__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:39:15,056 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:39:15] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__2c8068cc_a278_448c_8d8f_a307b56c2f63__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:39:15,056 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:39:15] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__9f316b00_4aae_43ce_abfc_efa61dbc46a6__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:39:15,109 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:39:15] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__8e073bbd_a458_4b6e_8c8c_ef6978995c94__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:39:15,134 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:39:15] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__7b4c5499_0a99_416c_bc88_ce1c5c75ff89__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:39:15,168 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:39:15] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__44306956_fcde_41a7_bb0c_021f93f06988__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:39:15,285 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:39:15] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__cdace88a_97c5_45fd_8183_88de912c0d77__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:39:15,336 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:39:15] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__5b9945b4_305f_4015_b2c8_ae73bbf7032f__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:39:15,356 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:39:15] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__aa29eaea_99f0_4742_aa67_8c8dd1be0819__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:39:15,494 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:39:15] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__c93d8f75_846c_4def_9d9c_511fac8f7988__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:39:15,515 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:39:15] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__538cebbf_507f_486b_821f_21c602ffce71__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:39:15,537 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:39:15] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__98df6214_dee1_4e5b_8e4d_cd546fc1be0b__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:39:15,637 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:39:15] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__51a8c855_569e_493a_9af5_ecef5963e4e3__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:39:15,666 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:39:15] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__68414c6b_b7a0_4288_8085_513ec7824a95__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:39:15,688 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:39:15] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__081ebcb3_d6d1_4610_92a0_fa12fb6e4098__2 HTTP/1.1[0m" 404 -
+2025-10-09 15:39:15,796 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:39:15] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__a3fa2d1c_4099_4a30_8fc3_9137db5bf628__0 HTTP/1.1[0m" 404 -
+2025-10-09 15:39:15,818 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:39:15] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__e3ef96f4_bc13_44bb_8a63_570a97e2b846__1 HTTP/1.1[0m" 404 -
+2025-10-09 15:39:15,836 - werkzeug - INFO - 127.0.0.1 - - [09/Oct/2025 15:39:15] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__4ab5bb0d_9a57_46be_8891_3cebd7624fd0__2 HTTP/1.1[0m" 404 -
+2025-10-10 10:11:33,611 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-10-10 10:11:33,612 - src.models.llama_model - INFO - Using Ollama model: llama3:latest
+2025-10-10 10:11:33,714 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.103:5000
+2025-10-10 10:11:33,714 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-10-10 10:11:33,788 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-10 10:11:35,525 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-10-10 10:11:35,525 - src.models.llama_model - INFO - Using Ollama model: llama3:latest
+2025-10-10 10:11:35,539 - werkzeug - WARNING -  * Debugger is active!
+2025-10-10 10:11:35,552 - werkzeug - INFO -  * Debugger PIN: 107-674-716
+2025-10-10 10:11:53,208 - werkzeug - INFO - 127.0.0.1 - - [10/Oct/2025 10:11:53] "GET / HTTP/1.1" 200 -
+2025-10-10 10:11:53,210 - werkzeug - INFO -  * Detected change in 'C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\\Lib\\encodings\\unicode_escape.py', reloading
+2025-10-10 10:11:53,497 - werkzeug - INFO - 127.0.0.1 - - [10/Oct/2025 10:11:53] "GET /static/css/style.css HTTP/1.1" 200 -
+2025-10-10 10:11:53,526 - werkzeug - INFO - 127.0.0.1 - - [10/Oct/2025 10:11:53] "GET /static/js/script.js HTTP/1.1" 200 -
+2025-10-10 10:11:54,479 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-10 10:11:56,355 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-10-10 10:11:56,355 - src.models.llama_model - INFO - Using Ollama model: llama3:latest
+2025-10-10 10:11:56,367 - werkzeug - WARNING -  * Debugger is active!
+2025-10-10 10:11:56,376 - werkzeug - INFO -  * Debugger PIN: 107-674-716
+2025-10-10 10:11:56,433 - werkzeug - INFO - 127.0.0.1 - - [10/Oct/2025 10:11:56] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__f5f81ef0_1f43_4206_b4ee_589a334a9cdb__0 HTTP/1.1[0m" 404 -
+2025-10-10 10:11:56,435 - werkzeug - INFO - 127.0.0.1 - - [10/Oct/2025 10:11:56] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__1c417535_2af4_4fce_a004_daa174bc51bd__1 HTTP/1.1[0m" 404 -
+2025-10-10 10:11:56,436 - werkzeug - INFO - 127.0.0.1 - - [10/Oct/2025 10:11:56] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__54a24bbd_60f2_4359_9819_39bf63969e3f__2 HTTP/1.1[0m" 404 -
+2025-10-10 10:11:56,439 - werkzeug - INFO - 127.0.0.1 - - [10/Oct/2025 10:11:56] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__23f76320_7735_4355_bfb8_a0437aff80e2__3 HTTP/1.1[0m" 404 -
+2025-10-10 10:11:56,440 - werkzeug - INFO - 127.0.0.1 - - [10/Oct/2025 10:11:56] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__cad21a25_d3ba_4896_9e63_d5c8b850f939__4 HTTP/1.1[0m" 404 -
+2025-10-10 10:11:56,442 - werkzeug - INFO - 127.0.0.1 - - [10/Oct/2025 10:11:56] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__48bb8036_925a_4318_99e8_07f73ec6cf00__5 HTTP/1.1[0m" 404 -
+2025-10-10 10:11:57,529 - werkzeug - INFO - 127.0.0.1 - - [10/Oct/2025 10:11:57] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__e9468cd2_a4d5_4a7a_970d_32cc7b9042b4__0 HTTP/1.1[0m" 404 -
+2025-10-10 10:11:57,554 - werkzeug - INFO - 127.0.0.1 - - [10/Oct/2025 10:11:57] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__0abe5fcf_26b4_4e41_be86_25d5fd782330__1 HTTP/1.1[0m" 404 -
+2025-10-10 10:11:57,576 - werkzeug - INFO - 127.0.0.1 - - [10/Oct/2025 10:11:57] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__b7079583_74cc_47ee_a029_380148eea4fa__2 HTTP/1.1[0m" 404 -
+2025-10-10 10:11:57,706 - werkzeug - INFO - 127.0.0.1 - - [10/Oct/2025 10:11:57] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__d2bb4389_d3f9_45b4_abae_fa0bb703c7bb__0 HTTP/1.1[0m" 404 -
+2025-10-10 10:11:57,729 - werkzeug - INFO - 127.0.0.1 - - [10/Oct/2025 10:11:57] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__1e6d27fb_f639_4ee6_a626_4e507bd532d7__1 HTTP/1.1[0m" 404 -
+2025-10-10 10:11:57,758 - werkzeug - INFO - 127.0.0.1 - - [10/Oct/2025 10:11:57] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__feaef939_c333_46ca_92e7_1a17eb037a5d__2 HTTP/1.1[0m" 404 -
+2025-10-10 10:11:57,911 - werkzeug - INFO - 127.0.0.1 - - [10/Oct/2025 10:11:57] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__cca08586_b43c_4709_be0d_5f4afc8e7e25__0 HTTP/1.1[0m" 404 -
+2025-10-10 10:11:57,933 - werkzeug - INFO - 127.0.0.1 - - [10/Oct/2025 10:11:57] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__509034ee_2393_48c2_a2f2_26932e02253c__1 HTTP/1.1[0m" 404 -
+2025-10-10 10:11:57,969 - werkzeug - INFO - 127.0.0.1 - - [10/Oct/2025 10:11:57] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__3080165d_86f0_4e45_ae94_aa62ff561f22__2 HTTP/1.1[0m" 404 -
+2025-10-10 10:11:58,073 - werkzeug - INFO - 127.0.0.1 - - [10/Oct/2025 10:11:58] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__30366445_e606_4ed5_b8d2_ffe89a7c054f__0 HTTP/1.1[0m" 404 -
+2025-10-10 10:11:58,085 - werkzeug - INFO - 127.0.0.1 - - [10/Oct/2025 10:11:58] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__c86dd42c_235d_48e2_86f4_4a42568cf178__1 HTTP/1.1[0m" 404 -
+2025-10-10 10:11:58,108 - werkzeug - INFO - 127.0.0.1 - - [10/Oct/2025 10:11:58] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__8455bd12_1a1a_4fa2_b810_996a963467c7__2 HTTP/1.1[0m" 404 -
+2025-10-10 10:11:58,217 - werkzeug - INFO - 127.0.0.1 - - [10/Oct/2025 10:11:58] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__28efe887_6616_422a_a58b_7ba9d49dda2a__0 HTTP/1.1[0m" 404 -
+2025-10-10 10:11:58,242 - werkzeug - INFO - 127.0.0.1 - - [10/Oct/2025 10:11:58] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__6fcee438_d3e2_4fe5_835a_6ace6fc2f37e__1 HTTP/1.1[0m" 404 -
+2025-10-10 10:11:58,266 - werkzeug - INFO - 127.0.0.1 - - [10/Oct/2025 10:11:58] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__8f9e4be7_2717_4c9b_89f3_72891b3ebec5__2 HTTP/1.1[0m" 404 -
+2025-10-10 10:11:58,393 - werkzeug - INFO - 127.0.0.1 - - [10/Oct/2025 10:11:58] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__9e033dc1_8b81_471b_a61f_2ad012e12521__0 HTTP/1.1[0m" 404 -
+2025-10-10 10:11:58,426 - werkzeug - INFO - 127.0.0.1 - - [10/Oct/2025 10:11:58] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__c3870ec9_7026_4f75_8e72_e1e3d5c98e25__1 HTTP/1.1[0m" 404 -
+2025-10-10 10:11:58,445 - werkzeug - INFO - 127.0.0.1 - - [10/Oct/2025 10:11:58] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__8646e9ae_2b58_4c26_9d91_bd5b0d2b2e46__2 HTTP/1.1[0m" 404 -
+2025-10-10 10:11:59,283 - werkzeug - INFO - 127.0.0.1 - - [10/Oct/2025 10:11:59] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-10-10 10:13:30,883 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-10-10 10:13:30,884 - src.models.llama_model - INFO - Using Ollama model: llama3:latest
+2025-10-10 10:13:30,905 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.103:5000
+2025-10-10 10:13:30,905 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-10-10 10:13:30,914 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-10 10:13:32,658 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-10-10 10:13:32,658 - src.models.llama_model - INFO - Using Ollama model: llama3:latest
+2025-10-10 10:13:32,667 - werkzeug - WARNING -  * Debugger is active!
+2025-10-10 10:13:32,677 - werkzeug - INFO -  * Debugger PIN: 107-674-716
+2025-10-10 10:13:37,784 - werkzeug - INFO - 127.0.0.1 - - [10/Oct/2025 10:13:37] "GET / HTTP/1.1" 200 -
+2025-10-10 10:13:38,094 - werkzeug - INFO - 127.0.0.1 - - [10/Oct/2025 10:13:38] "GET /static/css/style.css HTTP/1.1" 200 -
+2025-10-10 10:13:38,103 - werkzeug - INFO - 127.0.0.1 - - [10/Oct/2025 10:13:38] "GET /static/js/script.js HTTP/1.1" 200 -
+2025-10-10 10:13:39,079 - werkzeug - INFO - 127.0.0.1 - - [10/Oct/2025 10:13:39] "[35m[1mGET /api/health HTTP/1.1[0m" 500 -
+2025-10-10 10:13:39,582 - werkzeug - INFO -  * Detected change in 'C:\\Users\\reddy\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python312\\site-packages\\flask\\app.py', reloading
+2025-10-10 10:13:40,272 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-10 10:13:42,538 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-10-10 10:13:42,539 - src.models.llama_model - INFO - Using Ollama model: llama3:latest
+2025-10-10 10:13:42,550 - werkzeug - WARNING -  * Debugger is active!
+2025-10-10 10:13:42,563 - werkzeug - INFO -  * Debugger PIN: 107-674-716
+2025-10-10 10:13:42,625 - werkzeug - INFO - 127.0.0.1 - - [10/Oct/2025 10:13:42] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__89411498_4620_4aa0_a40f_f29df8fc6c3b__0 HTTP/1.1[0m" 404 -
+2025-10-10 10:13:42,626 - werkzeug - INFO - 127.0.0.1 - - [10/Oct/2025 10:13:42] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__fc74da04_e6d8_42c8_a72f_15ae83d4b458__1 HTTP/1.1[0m" 404 -
+2025-10-10 10:13:42,628 - werkzeug - INFO - 127.0.0.1 - - [10/Oct/2025 10:13:42] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__c401206d_8da6_4838_86b9_691bc3f5fddc__2 HTTP/1.1[0m" 404 -
+2025-10-10 10:13:42,629 - werkzeug - INFO - 127.0.0.1 - - [10/Oct/2025 10:13:42] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__5656f6f3_e6d9_400c_a75b_5e39be00f9dd__3 HTTP/1.1[0m" 404 -
+2025-10-10 10:13:42,631 - werkzeug - INFO - 127.0.0.1 - - [10/Oct/2025 10:13:42] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__c48879c6_1780_4cac_9cf2_61ecbd82fdbd__4 HTTP/1.1[0m" 404 -
+2025-10-10 10:13:42,634 - werkzeug - INFO - 127.0.0.1 - - [10/Oct/2025 10:13:42] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__dfaa4e6d_baac_465c_af7f_b01d169781a5__5 HTTP/1.1[0m" 404 -
+2025-10-10 10:13:43,168 - werkzeug - INFO - 127.0.0.1 - - [10/Oct/2025 10:13:43] "GET / HTTP/1.1" 200 -
+2025-10-10 10:13:43,804 - werkzeug - INFO - 127.0.0.1 - - [10/Oct/2025 10:13:43] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-10-10 10:13:56,152 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2025-10-10 10:13:56,155 - werkzeug - INFO - 127.0.0.1 - - [10/Oct/2025 10:13:56] "POST /api/chat HTTP/1.1" 200 -
+2025-10-10 10:13:58,285 - werkzeug - INFO -  * Detected change in 'C:\\Users\\reddy\\Downloads\\project implementation\\test_connections.py', reloading
+2025-10-10 10:13:58,286 - werkzeug - INFO -  * Detected change in 'C:\\Users\\reddy\\Downloads\\project implementation\\test_connections.py', reloading
+2025-10-10 10:13:58,286 - werkzeug - INFO -  * Detected change in 'C:\\Users\\reddy\\Downloads\\project implementation\\test_connections.py', reloading
+2025-10-10 10:13:58,298 - werkzeug - INFO -  * Detected change in 'C:\\Users\\reddy\\Downloads\\project implementation\\test_connections.py', reloading
+2025-10-10 10:13:59,043 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-10 10:14:01,486 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-10-10 10:14:01,487 - src.models.llama_model - INFO - Using Ollama model: llama3:latest
+2025-10-10 10:14:01,502 - werkzeug - WARNING -  * Debugger is active!
+2025-10-10 10:14:01,513 - werkzeug - INFO -  * Debugger PIN: 107-674-716
+2025-10-10 10:14:05,378 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2025-10-10 10:14:05,381 - werkzeug - INFO - 127.0.0.1 - - [10/Oct/2025 10:14:05] "POST /api/chat HTTP/1.1" 200 -
+2025-10-10 10:14:55,817 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2025-10-10 10:14:55,820 - werkzeug - INFO - 127.0.0.1 - - [10/Oct/2025 10:14:55] "POST /api/chat HTTP/1.1" 200 -
+2025-10-11 14:15:05,575 - werkzeug - INFO -  * Detected change in 'C:\\Users\\reddy\\Downloads\\project implementation\\src\\data\\__init__.py', reloading
+2025-10-11 14:15:05,592 - werkzeug - INFO -  * Detected change in 'C:\\Users\\reddy\\Downloads\\project implementation\\src\\rag\\__init__.py', reloading
+2025-10-11 14:15:05,593 - werkzeug - INFO -  * Detected change in 'C:\\Users\\reddy\\Downloads\\project implementation\\src\\data\\faq_database.py', reloading
+2025-10-11 14:15:05,594 - werkzeug - INFO -  * Detected change in 'C:\\Users\\reddy\\Downloads\\project implementation\\src\\rag\\ingest.py', reloading
+2025-10-11 14:15:05,594 - werkzeug - INFO -  * Detected change in 'C:\\Users\\reddy\\Downloads\\project implementation\\app.py', reloading
+2025-10-11 14:15:05,595 - werkzeug - INFO -  * Detected change in 'C:\\Users\\reddy\\Downloads\\project implementation\\src\\rag\\retriever.py', reloading
+2025-10-11 14:15:05,610 - werkzeug - INFO -  * Detected change in 'C:\\Users\\reddy\\Downloads\\project implementation\\src\\utils\\__init__.py', reloading
+2025-10-11 14:15:05,612 - werkzeug - INFO -  * Detected change in 'C:\\Users\\reddy\\Downloads\\project implementation\\src\\utils\\preprocessor.py', reloading
+2025-10-11 14:15:05,613 - werkzeug - INFO -  * Detected change in 'C:\\Users\\reddy\\Downloads\\project implementation\\src\\utils\\faq_matcher.py', reloading
+2025-10-11 14:15:05,614 - werkzeug - INFO -  * Detected change in 'C:\\Users\\reddy\\Downloads\\project implementation\\src\\models\\__init__.py', reloading
+2025-10-11 14:15:05,614 - werkzeug - INFO -  * Detected change in 'C:\\Users\\reddy\\Downloads\\project implementation\\src\\config\\settings.py', reloading
+2025-10-11 14:15:05,614 - werkzeug - INFO -  * Detected change in 'C:\\Users\\reddy\\Downloads\\project implementation\\src\\models\\llama_model.py', reloading
+2025-10-11 14:15:05,616 - werkzeug - INFO -  * Detected change in 'C:\\Users\\reddy\\Downloads\\project implementation\\src\\models\\model.py', reloading
+2025-10-11 14:15:07,409 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-11 14:15:12,868 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-10-11 14:15:12,869 - src.models.llama_model - INFO - Using Ollama model: llama3:latest
+2025-10-11 14:15:12,892 - werkzeug - WARNING -  * Debugger is active!
+2025-10-11 14:15:12,908 - werkzeug - INFO -  * Debugger PIN: 107-674-716
+2025-10-12 19:05:44,362 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-10-12 19:05:44,363 - src.models.llama_model - INFO - Using Ollama model: llama3:latest
+2025-10-12 19:05:44,521 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.102:5000
+2025-10-12 19:05:44,521 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-10-12 19:05:44,596 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-12 19:05:46,553 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-10-12 19:05:46,554 - src.models.llama_model - INFO - Using Ollama model: llama3:latest
+2025-10-12 19:05:46,573 - werkzeug - WARNING -  * Debugger is active!
+2025-10-12 19:05:46,658 - werkzeug - INFO -  * Debugger PIN: 389-490-904
+2025-10-12 19:05:46,762 - werkzeug - INFO - 127.0.0.1 - - [12/Oct/2025 19:05:46] "GET / HTTP/1.1" 200 -
+2025-10-12 19:05:46,764 - werkzeug - INFO -  * Detected change in 'C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\\Lib\\encodings\\unicode_escape.py', reloading
+2025-10-12 19:05:47,041 - werkzeug - INFO - 127.0.0.1 - - [12/Oct/2025 19:05:47] "[36mGET /static/js/script.js HTTP/1.1[0m" 304 -
+2025-10-12 19:05:47,052 - werkzeug - INFO - 127.0.0.1 - - [12/Oct/2025 19:05:47] "GET /static/css/style.css HTTP/1.1" 200 -
+2025-10-12 19:05:48,054 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-12 19:05:51,169 - httpx - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-10-12 19:05:51,170 - src.models.llama_model - INFO - Using Ollama model: llama3:latest
+2025-10-12 19:05:51,201 - werkzeug - WARNING -  * Debugger is active!
+2025-10-12 19:05:51,221 - werkzeug - INFO -  * Debugger PIN: 389-490-904
+2025-10-12 19:05:51,329 - werkzeug - INFO - 127.0.0.1 - - [12/Oct/2025 19:05:51] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__53d4ad32_6133_44f4_900b_aa114cf1bcba__0 HTTP/1.1[0m" 404 -
+2025-10-12 19:05:51,331 - werkzeug - INFO - 127.0.0.1 - - [12/Oct/2025 19:05:51] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__43519d1b_898d_4e1c_8e29_3873a8289467__1 HTTP/1.1[0m" 404 -
+2025-10-12 19:05:51,332 - werkzeug - INFO - 127.0.0.1 - - [12/Oct/2025 19:05:51] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__273a002c_7013_4594_9742_d2338129da87__2 HTTP/1.1[0m" 404 -
+2025-10-12 19:05:51,334 - werkzeug - INFO - 127.0.0.1 - - [12/Oct/2025 19:05:51] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__19c57002_04a0_4ee6_8426_4280cb53b87c__3 HTTP/1.1[0m" 404 -
+2025-10-12 19:05:51,337 - werkzeug - INFO - 127.0.0.1 - - [12/Oct/2025 19:05:51] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__1b046b02_b04b_4a36_9674_31d5f229308e__4 HTTP/1.1[0m" 404 -
+2025-10-12 19:05:51,341 - werkzeug - INFO - 127.0.0.1 - - [12/Oct/2025 19:05:51] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__be580f2a_2d65_4e17_8bee_6a1f805c656d__5 HTTP/1.1[0m" 404 -
+2025-10-12 19:05:53,140 - werkzeug - INFO - 127.0.0.1 - - [12/Oct/2025 19:05:53] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__45a29641_1b4f_4c5e_9662_baa6cedb4535__0 HTTP/1.1[0m" 404 -
+2025-10-12 19:05:53,192 - werkzeug - INFO - 127.0.0.1 - - [12/Oct/2025 19:05:53] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__dca75be8_f915_4f55_a950_ac094744ea0f__1 HTTP/1.1[0m" 404 -
+2025-10-12 19:05:53,244 - werkzeug - INFO - 127.0.0.1 - - [12/Oct/2025 19:05:53] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__ce004f0a_895e_4953_9efa_866627a6692b__2 HTTP/1.1[0m" 404 -
+2025-10-12 19:05:53,524 - werkzeug - INFO - 127.0.0.1 - - [12/Oct/2025 19:05:53] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__6368df56_519a_4960_961a_3b37e9b37a69__0 HTTP/1.1[0m" 404 -
+2025-10-12 19:05:53,613 - werkzeug - INFO - 127.0.0.1 - - [12/Oct/2025 19:05:53] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__3c44a938_7b86_4c1b_b03e_f7d1867fb5e9__1 HTTP/1.1[0m" 404 -
+2025-10-12 19:05:53,706 - werkzeug - INFO - 127.0.0.1 - - [12/Oct/2025 19:05:53] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__828d3ff9_8a62_423a_9a1b_1d0bda78acac__2 HTTP/1.1[0m" 404 -
+2025-10-12 19:05:54,000 - werkzeug - INFO - 127.0.0.1 - - [12/Oct/2025 19:05:54] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__ccb3d767_efe5_4a8e_8f4e_897d141b024e__0 HTTP/1.1[0m" 404 -
+2025-10-12 19:05:54,111 - werkzeug - INFO - 127.0.0.1 - - [12/Oct/2025 19:05:54] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__13064135_683f_4b29_a3cf_31c6ea6286e4__1 HTTP/1.1[0m" 404 -
+2025-10-12 19:05:54,185 - werkzeug - INFO - 127.0.0.1 - - [12/Oct/2025 19:05:54] "[33mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__e3447073_5e95_4c2f_b2a3_09d6ed8d87a6__2 HTTP/1.1[0m" 404 -
+2025-10-12 19:06:40,040 - httpx - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2025-10-12 19:06:40,044 - werkzeug - INFO - 127.0.0.1 - - [12/Oct/2025 19:06:40] "POST /api/chat HTTP/1.1" 200 -

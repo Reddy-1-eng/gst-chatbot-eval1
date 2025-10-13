@@ -1,0 +1,8 @@
+flask
+ollama
+requests
+python-dotenv
+pandas
+openpyxl
+rank-bm25
+rank-bm25

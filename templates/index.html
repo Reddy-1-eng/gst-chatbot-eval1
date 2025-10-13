@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Finance & Tax Guidance Bot</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <script src="https://kit.fontawesome.com/a076d05399.js"></script>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <div class="logo">🧾 FinanceBot</div>
+    <button id="modeToggle" class="mode-toggle">
+      <i class="fas fa-moon"></i>
+    </button>
+  </div>
+
+  <div class="welcome-section">
+    <h1 class="welcome-title">Welcome to FinanceBot</h1>
+    <p class="welcome-subtitle">Your AI-powered finance and tax guidance assistant</p>
+  </div>
+
+  <div class="quick-actions">
+    <div class="action-card" onclick="askQuestion('What are the tax deductions I can claim?')">
+      <h3>💰 Tax Deductions</h3>
+      <p>Learn about eligible tax deductions</p>
+    </div>
+    <div class="action-card" onclick="askQuestion('How do I file my taxes?')">
+      <h3>📋 Tax Filing</h3>
+      <p>Step-by-step tax filing guide</p>
+    </div>
+    <div class="action-card" onclick="askQuestion('What is capital gains tax?')">
+      <h3>📈 Capital Gains</h3>
+      <p>Understanding capital gains taxation</p>
+    </div>
+    <div class="action-card" onclick="askQuestion('How to save for retirement?')">
+      <h3>🏦 Retirement Planning</h3>
+      <p>Retirement savings strategies</p>
+    </div>
+  </div>
+
+  <div class="chat-container">
+    <div id="chatMessages"></div>
+  </div>
+
+  <div class="chat-input-container">
+    <button id="micBtn" class="mic-btn"><i class="fas fa-microphone"></i></button>
+    <input type="text" id="chatInput" placeholder="Ask me anything about finance and taxes..." />
+    <button id="sendBtn" class="send-btn"><i class="fas fa-paper-plane"></i></button>
+  </div>
+</div>
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
